@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-yellow-600;
+  }
+  
+  body {
+    @apply bg-black text-yellow-400;
+  }
+  
+  input, textarea, select {
+    @apply bg-gray-900 border-yellow-600 text-yellow-400 placeholder-yellow-600/50;
+  }
+  
+  input:focus, textarea:focus, select:focus {
+    @apply ring-yellow-500 border-yellow-500;
+  }
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
